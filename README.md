@@ -107,6 +107,7 @@
 | [0455-assign-cookies](https://github.com/bharathtanigadapa1/leetcode-/tree/master/0455-assign-cookies) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bharathtanigadapa1/leetcode-/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/bharathtanigadapa1/leetcode-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/bharathtanigadapa1/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Recursion
 |  |
 | ------- |
@@ -166,6 +167,7 @@
 | [0692-top-k-frequent-words](https://github.com/bharathtanigadapa1/leetcode-/tree/master/0692-top-k-frequent-words) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/bharathtanigadapa1/leetcode-/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/bharathtanigadapa1/leetcode-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/bharathtanigadapa1/leetcode-/tree/master/3983-subsequence-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
